@@ -1,2 +1,2 @@
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/121990449/6e8e398c-1a7c-4e4a-a52d-a923e5977943)
-https://www.figma.com/file/ZnSH2P0gdMJTBQCC16n9vH/CRC?type=design&node-id=0-1&mode=design&t=ba3eoBfivJ6szDsW-0
+[Link](https://www.figma.com/file/ZnSH2P0gdMJTBQCC16n9vH/CRC?type=design&node-id=0-1&mode=design&t=ba3eoBfivJ6szDsW-0)

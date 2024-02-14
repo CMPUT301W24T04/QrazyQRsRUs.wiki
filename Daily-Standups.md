@@ -9,3 +9,6 @@ Arber: Created storyboard for user stories US 01.08.01 and US 01.09.01
 
 ### Monday, Feb. 12th, 2024
 John: Created the story board for user story 01.04.01, updated user story 01.01.01 to include 01.01.02
+
+### Tuesday, Feb. 13th, 2024
+John: Created the story board for user story 01.03.01, and 01.05.01. Updated user stories to move buttons to view notifications, and view attendees around. Added a scrollbar to scrolling screens.

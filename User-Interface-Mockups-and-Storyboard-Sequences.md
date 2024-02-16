@@ -1,5 +1,3 @@
-put image of storyboard here
-
 
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/7f9c57ea-fb94-4c92-ad65-8b2a244e28a3)
 

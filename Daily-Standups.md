@@ -12,3 +12,6 @@ John: Created the story board for user story 01.04.01, updated user story 01.01.
 
 ### Tuesday, Feb. 13th, 2024
 John: Created the story board for user story 01.03.01, and 01.05.01. Updated user stories to move buttons to view notifications, and view attendees around. Added a scrollbar to scrolling screens.
+
+### Thursday, Feb. 15th, 2024
+John: Revised CRC cards, unified parts of the storyboard to have a consistent visual scheme.

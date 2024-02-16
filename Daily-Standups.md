@@ -22,5 +22,6 @@ Arber: Added some new classes to the CRC cards, made arrows connect to buttons a
 Mikael: Created a skeleton for the product backlog
 
 ### Friday, Feb. 16th, 2024
-Arber: Worked on the acceptance criteria for attendees and administrator
-Mikael: Completed the product backlog
+Arber: Worked on the acceptance criteria for attendees and administrator  
+Mikael: Completed the product backlog  
+John: Described acceptance criteria for organizers and administrators

@@ -15,3 +15,7 @@ John: Created the story board for user story 01.03.01, and 01.05.01. Updated use
 
 ### Thursday, Feb. 15th, 2024
 John: Revised CRC cards, unified parts of the storyboard to have a consistent visual scheme.
+Arber: Added some new classes to the CRC cards, made arrows connect to buttons and other user input to convey functionality better in the storyboard
+
+### Friday, Feb. 16th, 2024
+Arber: Worked on the acceptance criteria for attendees and administrator

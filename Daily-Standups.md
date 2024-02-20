@@ -25,3 +25,6 @@ Mikael: Created a skeleton for the product backlog
 Arber: Worked on the acceptance criteria for attendees and administrator  
 Mikael: Completed the product backlog  
 John: Described acceptance criteria for organizers and administrators
+
+### Monday, Feb. 19th, 2024
+John: Created XML files for new event fragments, nav graph, and nav host. Learning how Navigation works in Android Studio, and how to use NavController and NavHosts to navigate through fragments to make the event creation process come to life

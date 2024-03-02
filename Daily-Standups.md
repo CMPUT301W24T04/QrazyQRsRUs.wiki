@@ -28,8 +28,8 @@ John: Described acceptance criteria for organizers and administrators
 
 ### Monday, Feb. 19th, 2024
 * John 
-** Created XML files for new event fragments, nav graph, and nav host. 
-** I will learn how Navigation works in Android Studio, and how to use NavController and NavHosts to navigate through fragments to make the event creation process come to life
+* * Created XML files for new event fragments, nav graph, and nav host. 
+* * I will learn how Navigation works in Android Studio, and how to use NavController and NavHosts to navigate through fragments to make the event creation process come to life
 
 ### Wednesday, Feb. 21st, 2024
 John: Created theme to apply to app. Finished navigation for the new event sequence. Implemented first draft of QR code generation using ZXing

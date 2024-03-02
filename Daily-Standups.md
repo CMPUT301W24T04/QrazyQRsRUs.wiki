@@ -28,3 +28,26 @@ John: Described acceptance criteria for organizers and administrators
 
 ### Monday, Feb. 19th, 2024
 John: Created XML files for new event fragments, nav graph, and nav host. Learning how Navigation works in Android Studio, and how to use NavController and NavHosts to navigate through fragments to make the event creation process come to life
+
+### Wednesday, Feb. 21st, 2024
+John: Created theme to apply to app. Finished navigation for the new event sequence. Implemented first draft of QR code generation using ZXing
+Afraz: Created Event class.
+
+### Thursday, Feb. 22nd, 2024
+Mikael: Created firestore documents for events, users, and images. Added dependencies to gradle.
+Arber: Created list of attendees screen.
+
+### Friday, Feb. 23rd, 2024
+John: Implemented first draft of image upload.
+
+### Saturday, Feb. 24th, 2024
+John: Implemented Image resizing using Source
+
+### Wednesday, Feb. 28th, 2024
+Aditya: Created first draft of profile editing screen
+
+### Thursday, Feb. 29th, 2024
+Ikjyot: Beginning to look into notification implementation
+
+### Saturday, Mar. 2nd, 2024
+John: Revised storyboard to include feedback from Project Part 2

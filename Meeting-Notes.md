@@ -23,7 +23,7 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Image uploads and firestore
 * Choosing next user stories to work on
 
-### February 28th, 2024
+### February 28th, 2024 5:00pm - 6:30pm
 * Merging what we are working on to work with everything else
 * Catching up to get everybody on the same page
 * Other requirements for Project Part 3

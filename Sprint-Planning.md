@@ -23,3 +23,4 @@ Find the weekly sprint plannings here.
 ### March 1st - March 9th, 2024
 * John, Arber, Mikael, Ikjyot, Aditya, Afraz
 * Merging work together, finishing secondary user stories. Catching up absent group members.
+* Reviewing and updating work from Project Part 2 to incorporate feedback.

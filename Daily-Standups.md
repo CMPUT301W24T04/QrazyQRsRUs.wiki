@@ -65,7 +65,7 @@ John: Described acceptance criteria for organizers and administrators
 * John 
    * Revised storyboard to include feedback from Project Part 2
    * Will revise my current code to make it look nicer, and to make prototype more closely resemble storyboard
-   * Will look into scanning uploading QR codes, and selecting existing QR codes
+   * Will look into scanning QR codes as images, instead of through the camera, and selecting existing QR codes
    * Will continue to revise the story board
    * I need the firebase bug to be fixed, and information from either Arber or Mikael as to how to store events and get them from the firebase
 

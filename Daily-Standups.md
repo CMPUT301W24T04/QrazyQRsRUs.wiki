@@ -68,3 +68,9 @@ John: Described acceptance criteria for organizers and administrators
    * Will look into scanning uploading QR codes, and selecting existing QR codes
    * Will continue to revise the story board
    * I need the firebase bug to be fixed, and information from either Arber or Mikael as to how to store events and get them from the firebase
+
+### Sunday, Mar. 3rd, 2024
+* John
+   * Implemented ZXing barcode scanner activity to get content of QR code
+   * Will continue revising storyboard
+   * Will start on UML diagram

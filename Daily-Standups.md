@@ -63,7 +63,7 @@ John: Described acceptance criteria for organizers and administrators
 
 ### Saturday, Mar. 2nd, 2024
 * John 
-   * Revised storyboard to include feedback from Project Part 2
+   * Revised storyboard to include feedback from Project Part 2 (feedback points 1,3,5)
    * Will revise my current code to make it look nicer, and to make prototype more closely resemble storyboard
    * Will look into scanning QR codes as images, instead of through the camera, and selecting existing QR codes
    * Will continue to revise the story board
@@ -74,3 +74,17 @@ John: Described acceptance criteria for organizers and administrators
    * Implemented ZXing barcode scanner activity to get content of QR code
    * Will continue revising storyboard
    * Will start on UML diagram
+
+### Monday, Mar. 4th, 2024
+* John
+   * Continued to revise storyboard with feedback from Project Part 2 (feedback points 4, 6)
+
+### Tuesday, Mar. 5th, 2024
+* John
+   * Finished revising storyboard with feedback from Project Part 2
+   * Will update storyboard with new user stories for Project Part 3
+
+### Wednesday, Mar. 6th, 2024
+* John
+   * Added error handling for QR uploading and generation
+   * Changed QR generation to help user generate a unique QR code that is not already in use

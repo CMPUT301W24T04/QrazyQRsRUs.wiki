@@ -88,3 +88,4 @@ John: Described acceptance criteria for organizers and administrators
 * John
    * Added error handling for QR uploading and generation
    * Changed QR generation to help user generate a unique QR code that is not already in use
+   * I need the Event document that is used in firebase to have a field that holds the "content" of the QR code they are tied to

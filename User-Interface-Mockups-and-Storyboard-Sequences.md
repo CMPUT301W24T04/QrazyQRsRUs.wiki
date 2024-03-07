@@ -1,5 +1,6 @@
 UI Mockup:
 [UI Mockup Link](https://www.figma.com/file/i9uVa8Fut6Wz0KnDodiyCc/UI-Mockup?type=design&node-id=0-1&mode=design&t=QbtfoDB8wKVQmimO-0)
+
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/b118ab7c-80ab-4930-a1b3-342b38c97e42)
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/ee5226e6-a6b1-4f38-b31b-68e4d0c40f87)
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/c7c5a576-4beb-4ed4-9262-48a1d3114f3a)

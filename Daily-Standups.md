@@ -89,3 +89,9 @@ John: Described acceptance criteria for organizers and administrators
    * Added error handling for QR uploading and generation
    * Changed QR generation to help user generate a unique QR code that is not already in use
    * I need the Event document that is used in firebase to have a field that holds the "content" of the QR code they are tied to
+
+* Arber
+   * Finished the attendee and event list that gets information from database
+   * Finished getting bundle from listview click to display information on next screen
+   * Need to make sure the database retrieval is compatible with the classes in main after merge
+   * Need to get the profile and event view fragments compatible with listview click

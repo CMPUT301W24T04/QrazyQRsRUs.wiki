@@ -16,8 +16,8 @@ Find the weekly sprint plannings here.
 ### February 23rd - February 29th, 2024
 * John, Arber, Mikael, Aditya
 * Continuation of previous sprint. Reviewing and refining completed user stories, integrating firebase, and merging work together.
-* John, Afraz: US 01.01.01 & US 02.02.01
-* Aditya: US 02.02.03
+* John: 02.02.01, US 01.01.02
+* Aditya: US 02.02.03, US 02.05.01
 * Mikael: US 02.06.01, 02.04.01
 * Arber, Ikjyot: US 01.02.01 & 02.01.01
 
@@ -25,7 +25,9 @@ Find the weekly sprint plannings here.
 * John, Arber, Mikael, Ikjyot, Aditya, Afraz
 * Afraz: US 02.07.01, US 01.11.01
 * Ikjyot: US 02.03.01
+* Arber: US 02.08.01
 
+* All of the user stories for displaying lists now come easily, with firebase functions created by Arber, John, and Mikael
 * Merging work together, finishing secondary user stories. Catching up absent group members.
 * Creating Unit test for model and controller classes, UI tests for fragments/activities
 * Reviewing and updating work from Project Part 2 to incorporate feedback.

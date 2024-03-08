@@ -3,7 +3,7 @@ UI Mockup:
 
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/b118ab7c-80ab-4930-a1b3-342b38c97e42)
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/ee5226e6-a6b1-4f38-b31b-68e4d0c40f87)
-![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/c7c5a576-4beb-4ed4-9262-48a1d3114f3a)
+![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/bcce32e6-183a-42b5-9f46-26d481354479)
 
 
 

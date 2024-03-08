@@ -12,7 +12,7 @@ Storyboard:
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/dd9f6fdb-02ed-4ca6-8f12-82b3640d795f)
 
 Attendee: 
-![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/22f64a85-176a-4807-9705-8e8f9a24d882)
+![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/4ca5cf2b-29e0-4419-bbc0-777e5cc7727b)
 
 Organizer:
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/70e634b3-6c3d-4e9f-8793-336457837390)

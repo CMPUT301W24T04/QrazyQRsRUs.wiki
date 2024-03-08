@@ -95,3 +95,10 @@ John: Described acceptance criteria for organizers and administrators
    * Finished getting bundle from listview click to display information on next screen
    * Need to make sure the database retrieval is compatible with the classes in main after merge
    * Need to get the profile and event view fragments compatible with listview click
+
+### Thursday, Mar. 7th, 2024
+* John
+
+* Arber
+  * Finished the CRC cards and UI Mockup
+  * Helped with a bit of the listview implementation

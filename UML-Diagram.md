@@ -1,1 +1,1 @@
-![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/b84b7dfc-9f90-4ae4-a428-ef4d4f9bf9ae)
+[UML Link](https://www.figma.com/file/8qT6PJ0wsmZik5fSYhd8UN/UML?type=design&node-id=0-1&mode=design&t=5hOrkrvnVR8xyFcB-0)

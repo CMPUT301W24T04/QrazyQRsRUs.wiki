@@ -9,7 +9,7 @@ UI Mockup:
 
 Storyboard:
 [StoryBoard Link](https://www.figma.com/file/BfWvb3HDY6MkffuACISuJM/StoryBoard?type=design&node-id=0-1&mode=design&t=Og3053oiuE5pirSH-0)
-![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/dd9f6fdb-02ed-4ca6-8f12-82b3640d795f)
+![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/4845f04b-d756-4076-a77c-fa203c929791)
 
 Attendee: 
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/31d06115-4e31-49aa-8544-b2c787088616)

@@ -17,10 +17,15 @@ Find the weekly sprint plannings here.
 * John, Arber, Mikael, Aditya
 * Continuation of previous sprint. Reviewing and refining completed user stories, integrating firebase, and merging work together.
 * John, Afraz: US 01.01.01 & US 02.02.01
-* Mikael, Aditya: US 02.02.03 & 02.04.01
+* Aditya: US 02.02.03
+* Mikael: US 02.06.01, 02.04.01
 * Arber, Ikjyot: US 01.02.01 & 02.01.01
 
 ### March 1st - March 9th, 2024
 * John, Arber, Mikael, Ikjyot, Aditya, Afraz
+* Afraz: US 02.07.01, US 01.11.01
+* Ikjyot: US 02.03.01
+
 * Merging work together, finishing secondary user stories. Catching up absent group members.
+* Creating Unit test for model and controller classes, UI tests for fragments/activities
 * Reviewing and updating work from Project Part 2 to incorporate feedback.

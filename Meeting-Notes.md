@@ -57,3 +57,6 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Implementation of different lists (events made, events signed up for, browse events) with navigation and FirebaseDB functions
 * Javadocs and code cleanup
 * Edit profile conversion to a fragment, attaching to Navbar
+
+### March 13th, 2024 7:30pm-8:30pm
+* Planning for our Lab Demo

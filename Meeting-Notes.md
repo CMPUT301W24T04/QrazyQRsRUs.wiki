@@ -27,3 +27,33 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Merging what we are working on to work with everything else
 * Catching up to get everybody on the same page
 * Other requirements for Project Part 3
+
+### February 29th, 2024 5:00pm - 6:30pm
+* Meeting in the lab
+* Clarifying with Bhavnoor the difference between check-ins and sign-ups. Understanding what checking in multiple times could look like
+* Reviewing Project Part 2 feedback
+
+### March 1st, 2024 5:00pm - 7:00pm
+* Planning next sprint
+* Fixing Gradle
+* Codebase work to be done for Project Part 3
+* Project Modeling work to be done for Project Part 3
+* SCRUM & what we need done
+
+### March 4th, 2024 5:00pm - 7:00pm
+* Using the new Firebase functions
+* Updates to the storyboard to address feedback and new user stories
+* Discussing what is required to add functionality for two QR codes (new firebase function, new UI, new lists)
+* Logging in users
+
+### March 6th, 2024 12:00pm - 8:30pm
+* Pair programming
+* Fixing crucial bugs
+* Adding new navigation to get to screens recently merged
+* Completed updated storyboard, CRC cards, and UI mockup
+
+### March 7th, 2024 10:00am - 12:00pm and 2:00pm-11:30pm
+* Unit tests/UI tests
+* Implementation of different lists (events made, events signed up for, browse events) with navigation and FirebaseDB functions
+* Javadocs and code cleanup
+* Edit profile conversion to a fragment, attaching to Navbar

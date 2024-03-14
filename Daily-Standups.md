@@ -102,3 +102,12 @@ John: Described acceptance criteria for organizers and administrators
 * Arber
   * Finished the CRC cards and UI Mockup
   * Helped with a bit of the listview implementation
+
+### Wednesday, Mar. 13th
+* John
+   * Fixed navigation with the my events screen, and event details screen.
+   * Trying to add view attendees list screen to event details screen
+
+### Thursday, Mar. 14th
+* John
+   * Fixed check-ins, users can now scan a check-in qr code, which will automatically check them in and navigate them to the corresponding event details screen

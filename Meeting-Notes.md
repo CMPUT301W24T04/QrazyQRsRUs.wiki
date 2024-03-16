@@ -60,3 +60,9 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 
 ### March 13th, 2024 7:30pm-8:30pm
 * Planning for our Lab Demo
+
+### March 15th, 2024 5:00pm-5:30pm
+* Planning sprint for the weekend
+* Identifying what priorities for different tasks.
+* Fixing users stories from project part 3
+* Lab demo debrief

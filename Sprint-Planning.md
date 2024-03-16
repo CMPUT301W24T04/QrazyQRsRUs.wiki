@@ -36,3 +36,14 @@ Find the weekly sprint plannings here.
 * Creating Unit test for model and controller classes, UI tests for fragments/activities
 * Reviewing and updating work from Project Part 2 to incorporate feedback.
 * Ensuring all code is well documented with Javadocs for functions, and a header for all classes.
+
+### March 15th - 18th (mini-sprint), 2024
+* John, Arber, Mikael, Ikjyot, Aditya, Afraz
+* Afraz: Finish limiting number of attendees, research push notifications, UI.
+* Ikjyot: Connect view announcements screen to event details screen. Implement announcements without push notification for now.
+* Arber: Connect attendees list view to event details screen. 
+* Mikael: US 02.09.01, US 01.02.01, US 02.06.01, US 02.04.01
+* John: Finish check-ins. Restrict ability to check-in only to users that are already signed up. Display QR code on event details screen. Fix initals profile picture generation. Restrict sign-up button to only be visible to those who do not own the event, and who are not already signed up. 
+* Aditya: Change ViewProfileFragment to have an edit and view mode.
+
+* Everyone: TESTS!!!

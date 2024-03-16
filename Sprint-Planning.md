@@ -42,7 +42,7 @@ Find the weekly sprint plannings here.
 * Afraz: Finish limiting number of attendees, research push notifications, UI.
 * Ikjyot: Connect view announcements screen to event details screen. Implement announcements without push notification for now.
 * Arber: Connect attendees list view to event details screen. 
-* Mikael: US 02.09.01, US 01.02.01, US 02.06.01, US 02.04.01
+* Mikael: Implement listener in FirebaseDB. Fix get check-ins FirebaseDB function.
 * John: Finish check-ins. Restrict ability to check-in only to users that are already signed up. Display QR code on event details screen. Fix initals profile picture generation. Restrict sign-up button to only be visible to those who do not own the event, and who are not already signed up. 
 * Aditya: Change ViewProfileFragment to have an edit and view mode.
 

@@ -47,3 +47,12 @@ Find the weekly sprint plannings here.
 * Aditya: Change ViewProfileFragment to have an edit and view mode.
 
 * Everyone: TESTS!!!
+
+### March 19th - 20th (mini-sprint), 2024
+* John, Arber, Mikael, Ikjyot, Aditya, Afraz
+* Afraz & Ikjyot: Push notifications
+* Arber: Finish check-in and add signup list views to event details screen.
+* John & Mikael: Start admin screen
+* Aditya: Finish changing ViewProfileFragment
+
+* Everyone: TESTS!!!

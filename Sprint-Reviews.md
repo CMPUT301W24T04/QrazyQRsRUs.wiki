@@ -47,3 +47,12 @@
    * We need equal focus on all the requirements of Project Part 3
    * Everything must be merged
    * Code must be cleaned thoroughly
+
+# March 15th - 18th (mini-sprint), 2024
+   ## Attendees 
+   * John, Arber, Mikael, Ikjyot, Afraz, Aditya
+   ## Completed Work
+   * Navigation completely fixed, check-in fully functional, signup button fully functional, announcements screen and new announcements fully functional, Firebase functions for the administrator
+   ## Takeaways
+   * Make less bugs!!!
+   * We need to get everything done

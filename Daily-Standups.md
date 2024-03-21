@@ -111,3 +111,61 @@ John: Described acceptance criteria for organizers and administrators
 ### Thursday, Mar. 14th
 * John
    * Fixed check-ins, users can now scan a check-in qr code, which will automatically check them in and navigate them to the corresponding event details screen
+
+### Friday, Mar. 15th
+* Mikael
+   * Added Firebase functions that will be used by the administrator
+* John
+   * Updated viewProfileFragment
+
+### Saturday, Mar. 16th
+* Afraz
+   * Added UI for max attendees
+* John
+   * Working on Check-in qr codes, and uploading QR codes
+
+### Sunday, Mar. 17th
+* Ikjyot
+   * Announcements fragment completed
+* Mikael
+   * Created a CurrentUser singleton class
+* John
+   * Completed check-in qr scanning
+* Afraz
+   * Added max_attendees to bundle to update event creation sequence to use max_attendees
+
+### Monday, Mar. 18th
+* Ikjyot
+   * Updates UI for event details fragment
+* John
+   * Fixed navigation with announcements fragment, and navigation in general.
+
+### Tuesday, Mar. 19th
+* John
+   * Started on browsing images for admins
+   * Created the admin home fragment
+
+### Wednesday, Mar. 20th
+* John
+   * Starting admin view images fragment
+   * Adding callbacks to firebase functions
+   * Adding firebase functions
+* Mikael
+   * Completed admin browsing and deleting events
+* Afraz
+   * Creating theme to apply to fragments
+
+
+### Thursday, Mar. 21st
+* John
+   * Admin login screen, admin browse and remove images complete, admin browse and remove profiles complete
+   * Fixing bugs with Aditya
+* Aditya
+   * Finished view/edit mode on the profile screen
+   * Fixing bugs with John
+* Mikael
+   * Added toast for deletion confirmation
+* Ikjyot
+   * Testing notifications
+* Afraz
+   * UI updates for max attendees, and update profile picture

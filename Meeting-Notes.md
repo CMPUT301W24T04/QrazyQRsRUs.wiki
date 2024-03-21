@@ -72,3 +72,10 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Talking about UI improvements
 * Starting Administrator user stories
 * Fixing user stores and implementing user stories from project part 3
+
+### March 21st, 2024 5;00-5:30pm
+* Test firebase with mockito
+* Only organizers should be able to view location of attendees
+* Only send push notifications to those checked in
+* Use Firebase for push notifications
+* Looked into google maps implementation

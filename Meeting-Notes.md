@@ -79,3 +79,4 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Only send push notifications to those checked in
 * Use Firebase for push notifications
 * Looked into google maps implementation
+* Use ZXing's unit tests to test

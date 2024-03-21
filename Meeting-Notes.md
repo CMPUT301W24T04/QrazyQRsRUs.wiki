@@ -66,3 +66,9 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Identifying what priorities for different tasks.
 * Fixing users stories from project part 3
 * Lab demo debrief
+
+### March 18th, 2024 7:00pm-8:00pm
+* Sprint planning for Thursday
+* Talking about UI improvements
+* Starting Administrator user stories
+* Fixing user stores and implementing user stories from project part 3

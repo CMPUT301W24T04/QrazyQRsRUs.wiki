@@ -85,3 +85,4 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Assigning work for weekend mini-sprint
 * Small user stories that are being overlooked
 * What API to use for maps?
+* Organizing attendees in the check_in and signups list

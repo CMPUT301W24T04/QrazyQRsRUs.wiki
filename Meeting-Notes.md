@@ -80,3 +80,8 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Use Firebase for push notifications
 * Looked into google maps implementation
 * Use ZXing's unit tests to test
+
+### March 22nd, 2024 5:00-6:30pm
+* Assigning work for weekend mini-sprint
+* Small user stories that are being overlooked
+* What API to use for maps?

@@ -56,3 +56,11 @@ Find the weekly sprint plannings here.
 * Aditya: Finish changing ViewProfileFragment
 
 * Everyone: TESTS!!!
+
+### March 22nd - 25th (mini-sprint), 2024
+* John, Arber, Mikael, Aditya, Afraz
+* John: Push notifications, share intents
+* Arber: Finish check-in and signup for events, and start on geolocation
+* Afraz: Finish max-attendees, and start on geolocation
+* Mikael: Event milestone notification
+* Aditya: Upload profile picture

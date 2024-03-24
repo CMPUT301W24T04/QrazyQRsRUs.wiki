@@ -192,3 +192,9 @@ John: Described acceptance criteria for organizers and administrators
    * Started profile picture dialog
 * Mikael
    * Fixed Home events fragment
+
+### Sunday, Mar. 24th
+* Arber
+   * Attendee list UI and Adapter behavior
+* John
+   * Implemented builder pattern, revamped navigation for new event sequence to save state, and some more error checking

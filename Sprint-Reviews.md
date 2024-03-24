@@ -56,3 +56,11 @@
    ## Takeaways
    * Make less bugs!!!
    * We need to get everything done
+
+# March 18th - 21st (mini-sprint) 2024
+   ## Attendees
+   * John, Arber, Mikael, Ikjyot, Afraz, Aditya
+   ## Completed Work
+   * All admin screens, some UI stuff, max_attendees is getting there
+   ## Takeaways
+   * More frequent commits + smaller pull request = faster code review

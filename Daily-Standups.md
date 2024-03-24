@@ -169,3 +169,26 @@ John: Described acceptance criteria for organizers and administrators
    * Testing notifications
 * Afraz
    * UI updates for max attendees, and update profile picture
+
+### Friday, Mar. 22nd
+* John
+   * Added share intent to event details screen
+* Arber
+   * Added view checkin functionality
+* Ikjyot
+   * Refactoring Notifications
+* Aditya
+   * Changing text color to improve UI
+
+### Saturday, Mar. 23rd
+* John
+   * First draft of push notifications using a server implemented
+* Afraz
+   * Adding logic for max_attendees
+   * UI Revamp: event details
+* Arber
+   * Finished view signups
+* Aditya
+   * Started profile picture dialog
+* Mikael
+   * Fixed Home events fragment

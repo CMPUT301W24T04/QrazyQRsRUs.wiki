@@ -86,3 +86,9 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Small user stories that are being overlooked
 * What API to use for maps?
 * Organizing attendees in the check_in and signups list
+
+### March 25th, 2024 7:00-8:30pm
+* Assigning work for mini-sprint
+* Clarifying what is done and what is almost done
+* Catching everybody up on push notifications
+   * Adding organizer token to event to send milestone notifications

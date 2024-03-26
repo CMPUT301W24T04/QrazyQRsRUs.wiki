@@ -64,3 +64,12 @@
    * All admin screens, some UI stuff, max_attendees is getting there
    ## Takeaways
    * More frequent commits + smaller pull request = faster code review
+
+# March 22nd - 25th (mini-sprint) 2024
+   ## Attendees
+   * John, Arber, Mikael, Ikjyot, Afraz, Aditya
+   ## Completed Work
+   * Push notifications first draft, viewing signed up and checked in attendees, image uploading for users, max_attendees is getting there, share intent on event details screen, event details screen fixes.
+   ## Takeaways
+   * More frequent commits + smaller pull request = faster code review
+   * Must refactor a lot of code in order to test

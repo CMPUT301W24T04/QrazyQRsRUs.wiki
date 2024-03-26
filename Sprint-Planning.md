@@ -64,3 +64,11 @@ Find the weekly sprint plannings here.
 * Afraz: Finish max-attendees, and start on geolocation
 * Mikael: Event milestone notification
 * Aditya: Upload profile picture
+
+### March 26th - 28th (mini-sprint), 2024
+* John, Arber, Mikael, Aditya, Afraz, Ikjyot
+* John: Clean up push notifications, using push notifications to send milestone notifications
+* Arber: Starting on geolocation API, viewing other user's profiles from the attendee list view
+* Afraz: Getting location to provide to map API from device, finish max attendees, UI
+* Mikael: Fixing checkin and signup logic, fix event details UI, hiding attendee list view from non-organizer
+* Aditya: UI, navigating to event details screen after selecting a notification

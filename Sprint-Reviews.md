@@ -69,7 +69,7 @@
    ## Attendees
    * John, Arber, Mikael, Ikjyot, Afraz, Aditya
    ## Completed Work
-   * Push notifications first draft, viewing signed up and checked in attendees, image uploading for users, max_attendees is getting there, share intent on event details screen, event details screen fixes.
+   * Push notifications first draft, viewing signed up and checked in attendees, image uploading for users, max_attendees is getting there, share intent on event details screen, event details screen fixes, logic for milestone notifications.
    ## Takeaways
    * More frequent commits + smaller pull request = faster code review
    * Must refactor a lot of code in order to test

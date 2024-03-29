@@ -198,3 +198,41 @@ John: Described acceptance criteria for organizers and administrators
    * Attendee list UI and Adapter behavior
 * John
    * Implemented builder pattern, revamped navigation for new event sequence to save state, and some more error checking
+
+### Monday, Mar. 25th
+* Aditya
+   * Updating profile editing for split view/edit mode, new dialog to upload images/delete image
+* Arber
+   * Added ability to view profiles of attendees that are in the list of signups/check-ins
+   * First draft of list views of attendees completed
+* Mikael
+   * Milestone first draft completed, logic for when milestones are reached implemented
+* John
+   * Started writing tests for FirebaseDB and QRCodeGenerator
+
+### Tuesday, Mar. 26th
+* Mikael
+   * Fixing errors on the event details screen
+* Afraz
+   * UI update for my events and home events screen
+* John
+   * Fixing profile editing errors, changing upload logic to only upload custom images to firebase, handling state reversion when user cancels their update
+   * Started on tests
+
+### Wednesday, Mar. 27th
+* Mikael
+   * Fixing FirebaseDB bugs - user with no checkins throws errors
+   * Fixing errors caused by merge conflicts
+   * Fixing event details screen
+* Arber
+   * Finished attendee signup/checkin lists
+* John
+   * Added milestone notification functionality using Mikael's logic
+   * Updated Event and FirebaseDB functions to hold the organizer's FCM token to send milestone notifications to
+   * Updating backend and notification classes to hold an extra topic field.
+
+### Thursday, Mar. 28th
+* Arber
+   * Mapbox geolocation first draft, working on adding annotations
+* John
+   * Getting user location and updating their check-in with it - new singleton class.

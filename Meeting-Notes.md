@@ -92,3 +92,8 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Clarifying what is done and what is almost done
 * Catching everybody up on push notifications
    * Adding organizer token to event to send milestone notifications
+
+### March 28th, 2024 5:00-5:30pm
+* Practice Demo to Bhavnoor next week, have all functionality done by then
+* Fixing mapbox errors
+* Converting server backend to Java

@@ -236,3 +236,13 @@ John: Described acceptance criteria for organizers and administrators
    * Mapbox geolocation first draft, working on adding annotations
 * John
    * Getting user location and updating their check-in with it - new singleton class.
+
+### Friday, Mar. 29th
+* Arber
+   * Mapbox annotations being added
+* John
+   * Rewrote server in Java, added new way to navigate to admin screen, fixed crashes in the view profile fragment
+* Aditya
+   * Fixed UI for the event details screen,
+* Afraz
+   * Fixing UI for signup/checkin list, home events fragment

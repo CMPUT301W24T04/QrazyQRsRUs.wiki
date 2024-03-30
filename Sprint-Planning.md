@@ -72,3 +72,12 @@ Find the weekly sprint plannings here.
 * Afraz: Getting location to provide to map API from device, finish max attendees, UI
 * Mikael: Fixing checkin and signup logic, fix event details UI, hiding attendee list view from non-organizer
 * Aditya: UI, navigating to event details screen after selecting a notification
+
+### March 29th - April 1st (mini-sprint), 2024
+* John, Arber, Mikael, Aditya, Afraz, Ikjyot
+* John: Write tests for FirebaseDB, fix crashes in ViewProfileFragment
+* Arber: Finish mapbox geolocation, placing points at that location of checkins, write tests for the attendee lists
+* Afraz: Finish mapbox with Arber, write tests for the admin fragments, UI
+* Mikael: Writing logic to get the locations and names of each user that has checked into the event to display on the map, writing tests for events detail view
+* Aditya: Writing tests for ViewProfileFragment, UI
+* Ikjyot: Handling push notification clicks to navigate to the event details screen

@@ -73,3 +73,12 @@
    ## Takeaways
    * More frequent commits + smaller pull request = faster code review
    * Must refactor a lot of code in order to test
+
+# March 26th - 29th (mini-sprint) 2024
+   ## Attendees
+   * John, Arber, Mikael, Ikjyot, Afraz, Aditya
+   ## Completed Work
+   * Push notifications redone in Java, profile editing redone to reduce images saved to firebase, and to save state, new event creation screens save state, mapbox first draft, points are able to be placed on the map, singleton to handle updating user checkins with their geolocation position, bug fixes for edge cases where the user is not signed up/checked in for anything, max attendees finished and firebase updated to account for such, hiding pieces of event details screen depending on if the organizer/somebody who is signed up is viewing it, a few tests started
+   ## Takeaways
+   * Must refactor a lot of code in order to test
+   * We need to look at pieces of our app that need revision before the deadline, to make sure our submission is excellent!

@@ -97,3 +97,9 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Practice Demo to Bhavnoor next week, have all functionality done by then
 * Fixing mapbox errors
 * Converting server backend to Java
+
+### March 29th, 2024 5:00-6:30pm
+* Places where code needs to be updated
+* Places where project modelling needs to be updated
+* Places where UI needs to be updated
+* Assigning tests to write over the weekends

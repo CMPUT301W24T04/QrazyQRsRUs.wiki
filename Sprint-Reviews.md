@@ -82,3 +82,15 @@
    ## Takeaways
    * Must refactor a lot of code in order to test
    * We need to look at pieces of our app that need revision before the deadline, to make sure our submission is excellent!
+
+# March 30th - April 1st (mini-sprint) 2024
+   ## Attendees
+   * John, Arber, Mikael, Ikjyot, Afraz, Aditya
+   ## Completed Work
+   * UI redone in event details, new event screen, and attendee list view.
+   * First draft of placing annotations at user's location done
+   * Handling notification clicks started, needs more work
+   ## Takeaways
+   * Must refactor a lot of code in order to test
+   * Keep testing
+   * Keep project modelling in mind

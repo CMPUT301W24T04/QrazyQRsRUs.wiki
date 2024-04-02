@@ -81,3 +81,12 @@ Find the weekly sprint plannings here.
 * Mikael: Writing logic to get the locations and names of each user that has checked into the event to display on the map, writing tests for events detail view
 * Aditya: Writing tests for ViewProfileFragment, UI
 * Ikjyot: Handling push notification clicks to navigate to the event details screen
+
+### April 1st - April 3rd (mini-sprint), 2024
+* John, Arber, Mikael, Aditya, Afraz, Ikjyot
+* John: Write tests for FirebaseDB, work on handling notification clicks, CRC & UML for notifications
+* Arber: Finish mapbox geolocation, refine points, continue writing tests, CRC & UML for events attendees and geolocation
+* Afraz: Finish mapbox with Arber, write Admin fragment tests, start some CRC & UML
+* Mikael: Enabling and disabling geolocation for events, start admin CRC & UML
+* Aditya: Writing tests for ViewProfileFragment, UI
+* Ikjyot: Handling push notification clicks to navigate to the event details screen

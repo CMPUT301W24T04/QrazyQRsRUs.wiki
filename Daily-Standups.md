@@ -246,3 +246,9 @@ John: Described acceptance criteria for organizers and administrators
    * Fixed UI for the event details screen,
 * Afraz
    * Fixing UI for signup/checkin list, home events fragment
+
+### Monday, April 1st
+* John
+   * Pair programming on handling push notifications with Ikjyot
+* Ikjyot
+   * Pair programming on handling push notifications with John

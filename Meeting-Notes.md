@@ -103,3 +103,9 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Places where project modelling needs to be updated
 * Places where UI needs to be updated
 * Assigning tests to write over the weekends
+
+### April 1st, 2024 5:00-6:30pm
+* Fixing tests
+* Making local changes with new .gitignore
+* Grouping up to write tests - no test cases missed!
+* Project modelling

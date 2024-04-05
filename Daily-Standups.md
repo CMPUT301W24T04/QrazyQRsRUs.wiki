@@ -252,3 +252,34 @@ John: Described acceptance criteria for organizers and administrators
    * Pair programming on handling push notifications with Ikjyot
 * Ikjyot
    * Pair programming on handling push notifications with John
+
+### Tuesday, April 2nd
+* John
+   * Revised notification on-click behavior
+   * Experimenting with firebase testing
+* Ikjyot
+   * Finished first draft on notification on-click behavior
+* Aditya
+   * Added the app logo, and new UI on the event details screen
+
+### Wednesday, April 3rd
+* Mikael
+   * Null checking for attendee and event attributes
+   * CRC cards for admin fragments
+
+### Thursday, April 4th
+* John
+   * Wrote unit tests for first FirebaseDB function
+   * Fixing max attendees
+   * Refactoring FirebaseDB and calls to it
+   * Hiding the signup button
+   * Using CurrentUser singleton
+* Mikael
+   * Adding geolocation setting to new event sequence
+   * Fixed errors from merging
+   * Final draft of hiding the signup button
+* Arber
+   * Check in list and displaying checkins on the map first draft
+* Afraz
+   * Updating UI 
+      * icons for fabs, new colors, new attendee list view for events

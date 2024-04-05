@@ -109,3 +109,9 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Making local changes with new .gitignore
 * Grouping up to write tests - no test cases missed!
 * Project modelling
+
+### April 4th, 2024, 5:00-5:30pm
+* Some guidelines for a good demo: have a sequence of actions ready and perform them exactly, have every group member speak during the presentation, no crashes
+* Some places where UI (or lack thereof) makes our apps functionality unclear
+* Test cases need to be thorough, and cover every function
+* Planning to prepare a skit to present

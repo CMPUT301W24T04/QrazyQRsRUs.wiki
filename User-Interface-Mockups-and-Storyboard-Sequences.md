@@ -1,11 +1,8 @@
-UI Mockup:
-[UI Mockup Link](https://www.figma.com/file/i9uVa8Fut6Wz0KnDodiyCc/UI-Mockup?type=design&node-id=0-1&mode=design&t=QbtfoDB8wKVQmimO-0)
+[UI Mockup Link:](https://www.figma.com/file/ocuNdBYYHKyz7Tvcb5lBqy/UI-Mockup-Part-4?type=design&node-id=0-1&mode=design&t=sbsiwgviM1CUchc4-0)
 
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/b118ab7c-80ab-4930-a1b3-342b38c97e42)
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/ee5226e6-a6b1-4f38-b31b-68e4d0c40f87)
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/bcce32e6-183a-42b5-9f46-26d481354479)
-
-
 
 Storyboard:
 [StoryBoard Link](https://www.figma.com/file/BfWvb3HDY6MkffuACISuJM/StoryBoard?type=design&node-id=0-1&mode=design&t=Og3053oiuE5pirSH-0)

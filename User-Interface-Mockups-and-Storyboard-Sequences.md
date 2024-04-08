@@ -6,7 +6,8 @@
 
 Storyboard:
 [StoryBoard Link](https://www.figma.com/file/BfWvb3HDY6MkffuACISuJM/StoryBoard?type=design&node-id=0-1&mode=design&t=Og3053oiuE5pirSH-0)
-![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/110264883/4845f04b-d756-4076-a77c-fa203c929791)
+![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/121990449/76e876a4-2f06-445e-a69a-3fd42fbf8247)
+
 
 Attendee: 
 ![image](https://github.com/CMPUT301W24T04/QrazyQRsRUs/assets/121990449/fb2054dd-f993-4d35-971b-ff19587891f4)

@@ -115,3 +115,16 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Some places where UI (or lack thereof) makes our apps functionality unclear
 * Test cases need to be thorough, and cover every function
 * Planning to prepare a skit to present
+
+### April 5th, 2024, 5:00-7:00pm
+* Writing tests, debugging tests together, getting everyone started on UI and unit tests
+
+### April 7th, 2024, 6:45-9:00pm
+* Checking in on progress of tests
+* Fixing nav graphs
+* Fixing merge conflicts
+
+### April 8th, 2024, 12:00-4:00pm
+* Running tests
+* Giant merging
+* Last minute bug fixes

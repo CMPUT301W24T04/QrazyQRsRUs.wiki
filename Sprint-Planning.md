@@ -90,3 +90,13 @@ Find the weekly sprint plannings here.
 * Mikael: Enabling and disabling geolocation for events, start admin CRC & UML
 * Aditya: Writing tests for ViewProfileFragment, UI
 * Ikjyot: Handling push notification clicks to navigate to the event details screen
+
+### April 5th - April 7th (mini-sprint), 2024
+* John, Arber, Mikael, Aditya, Afraz, Ikjyot
+* Assigning tests:
+* John: FirebaseDB NewEventImageFragment NewEventPromoFragment NewEventQRFragment LocationSingleton QRCodeGenerator QRCodeScanHandler
+* Aditya: ViewProfileFragment MyEventsListFragment NewEventStartTimeFragment NewEventEndTimeFragment
+* Arber: attendeeList attendeeListAdapter eventList eventListAdapter attendeeSignupsList attendeeSignUpsAdapter
+* Afraz: adminHome adminViewImages adminViewEvents adminViewAttendees
+* Mikael: CurrentUser HomeFragment EventDetailsFragment HomeCheckedInListeAdpater HomeSignedUpListAdapter
+* Ikjyot: announcementView announcementEdit InitialsImageAdapter NotificationSender PushNotificationService

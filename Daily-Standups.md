@@ -283,3 +283,83 @@ John: Described acceptance criteria for organizers and administrators
 * Afraz
    * Updating UI 
       * icons for fabs, new colors, new attendee list view for events
+
+### Friday, April 5th
+* John 
+   * Refactoring profile picture generation to be shared with admin
+   * Fixing repeated milestone notifications
+   * Added error handling for logging in the user
+* Arber
+   * Customizing background image of marker on mapview
+* Mikael
+   * Cleaning up codebase: removing unused files
+* Afraz
+   * Updating UI
+
+### Saturday, April 6th
+* Aditya
+   * Created UI tests for NewEventTextFragment
+   * Cleaning up code base: fixing warnings from IDE
+* John
+   * Tested more of the FirebaseDB class
+   * Created UI tests for NewEventImageFragment
+* Arber
+   * Cleaning up codebase: added header comments to classes
+   * Created unit tests for adapters
+   * Created unit tests for CheckIn
+   * Started testing geolocation related features
+* Mikael
+   * Created UI tests for the EventDetailsFragment
+* Afraz
+   * Created UI tests for the AdminHomeFragment
+
+### Sunday, April 7th
+* Aditya
+   * Finished UI tests
+   * Created UI tests for MyEventsListFragment
+   * Cleaning up codebase: fixing weak warning
+* Arber
+   * Cleaning up codebase: adding comments and headers
+   * Created UI tests for announcementFragment, and for the attendee list views
+   * Adding Javadocs to classes
+* John
+   * Finished testing NewEventImageFragment
+   * Replaced uses of CurrentUser class (no longer in use)
+   * Created UI tests for NewEventQRFragment
+   * Created unit tests for QRCodeGenerator
+   * Started on unit tests for QRCodeScanHandler
+* Afraz
+   * Created Ui tests for AdminViewProfileFragment, AdminViewEventsFragment, and AdminViewImagesFragment
+   * Writing javadocs for classes
+   * I need: tests to be written for navigation to admin fragments
+* Mikael
+   * Finished UI tests for HomeFragment and EventDetailsFragment
+   * Fixing defect on EventDetailsFragment
+   * Cleaning up codebase: removing large blocks of commented out/unused code
+* Ikjyot
+   * Finished UI tests for AnnouncementsFragment
+   * Finished unit tests for InitialsGenerator
+
+### Monday, April 8th
+* Aditya
+   * Created UI tests for ViewProfileFragment
+* Afraz
+   * Finished Javadocs
+* John
+   * Fixed null checking for user and logging in user
+   * Moving permission requests to MainActivity
+   * Fixing navigation and state saving in NewEventStartTimeFragment
+* Mikael
+   * Added back button to geolocation screen
+   * Updating UI of checkin view to be consistent with signup view
+* Ikjyot
+   * Created UI tests for AnnouncementsEditFragment
+
+### Wednesday, April 10th
+* John
+   * fixed errors that we caught during the demo
+
+### Friday, April 12th
+* John
+   * fixed errors caused by the fix
+

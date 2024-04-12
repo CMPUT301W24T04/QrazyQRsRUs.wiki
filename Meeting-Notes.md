@@ -128,3 +128,13 @@ This page holds all of our meeting notes. Watch the chaos unfold.
 * Running tests
 * Giant merging
 * Last minute bug fixes
+
+### April 10th, 2024, 8:00-10:30pm
+* Planning the parts of our app to present
+* Planning what will be shown on screen during the demo
+* Dividing pieces of the demo to by spoken about by different members
+* Planning the presentation/script
+
+### April 11th, 2024, 3:30-4:40pm
+* Practice hooking up laptop to projector
+* Practice demo with lines, and timer

@@ -104,7 +104,7 @@
    ## Takeaways
    * Tests will be HARD, there will be ERRORS, but communicating the errors we are getting can help get them solved, because it is very likely another group member has ran into it before
 
-# April 1st - April 4th (mini-sprint) 2024
+# April 4th - April 8th (mini-sprint) 2024
    ## Attendees
    * John, Arber, Mikael, Ikjyot, Afraz, Aditya
    ## Completed Work
